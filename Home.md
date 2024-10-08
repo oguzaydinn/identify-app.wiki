@@ -5,3 +5,6 @@ Here I'll be providing notes about the weekly research I'll be doing for the pro
 ## Week 1
 1. [[Git Version Control|Git]]  
 2. [[Wikidata API|Diving into Wikibase API]]
+
+## Week 2
+1. [[User Story|User Story]]
