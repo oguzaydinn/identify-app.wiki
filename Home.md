@@ -8,3 +8,6 @@ Here I'll be providing notes about the weekly research I'll be doing for the pro
 
 ## Week 2
 1. [[User Story|User Story]]
+
+## Week 3
+1. [[RESTful APIs and HATEOAS|RESTful APIs and HATEOAS]]
